@@ -36,14 +36,6 @@ void sanchezsamuel_inicializarlista() {
     p2->siguiente = nullptr;
     cabeza->siguiente = p2;
 
-    proveedor* p3 = new proveedor;
-    p3->ssanchez_nomprov = "Materiales El Progreso";
-    p3->ssanchez_cedulaprov = 1037555666;
-    p3->ssanchez_locacionprov = "Cali";
-    p3->ssanchez_contacto = 3005558899;
-    p3->ssanchez_fechaing = "01/11/2023";
-    p3->siguiente = nullptr;
-    p2->siguiente = p3;
 }
 
 //Funcion de mostrador proveedor
